@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Output files generated at runtime
+database/Banks.db
+logs/code_log.txt
+data/output/Largest_banks_data.csv
+
+# Environments
+.venv/
+venv/
